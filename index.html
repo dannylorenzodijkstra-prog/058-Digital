@@ -364,6 +364,15 @@
                 font-weight: 600;
             }
 
+            .business-list a {
+                color: var(--gold);
+                text-decoration: none;
+            }
+
+                .business-list a:hover {
+                    text-decoration: underline;
+                }
+
         .form-group {
             margin-bottom: 18px;
         }
@@ -408,6 +417,21 @@
             font-size: 0.85rem;
             color: #ffb3b3;
         }
+
+        .form-note {
+            margin-top: 10px;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+            .form-note a {
+                color: var(--gold);
+                text-decoration: none;
+            }
+
+                .form-note a:hover {
+                    text-decoration: underline;
+                }
 
         .fs-banner-success:not(:empty) {
             margin-bottom: 16px;
@@ -520,6 +544,7 @@
                 <ul>
                     <li><a href="#diensten">Wat we doen</a></li>
                     <li><a href="#projecten">Projecten</a></li>
+                    <li><a href="/privacy.html">Privacy</a></li>
                     <li><a href="#contact" class="btn btn-primary" style="padding: 9px 18px;">Contact</a></li>
                 </ul>
             </nav>
@@ -657,6 +682,7 @@
                                 <li><strong>Plaats:</strong> Leeuwarden</li>
                                 <li><strong>KvK-nummer:</strong> 42231851</li>
                                 <li><strong>Btw-identificatienummer:</strong> NL005604432B88</li>
+                                <li><strong>E-mail:</strong> <a href="mailto:info@058digital.nl">info@058digital.nl</a></li>
                             </ul>
                         </div>
                     </div>
@@ -680,11 +706,12 @@
 
                             <div class="form-group">
                                 <label for="message">Bericht</label>
-                                <textarea id="message" name="message" placeholder="Vertel kort waar ik je mee kan helpen..." data-fs-field required></textarea>
+                                <textarea id="message" name="message" placeholder="Vertel kort waar we je bij kunnen helpen..." data-fs-field required></textarea>
                                 <span class="field-error" data-fs-error="message"></span>
                             </div>
 
                             <button type="submit" class="btn btn-primary" style="width: 100%;" data-fs-submit-btn>Bericht versturen</button>
+                            <p class="form-note">Door te versturen ga je akkoord met de verwerking van je bericht zoals beschreven in de <a href="/privacy.html">privacyverklaring</a>.</p>
                         </form>
                     </div>
                 </div>
@@ -702,6 +729,7 @@
                     <a href="https://zoekmijncadeau.nl" target="_blank" rel="noopener noreferrer">zoekmijncadeau.nl</a>
                     <a href="https://kunstbloemist.nl" target="_blank" rel="noopener noreferrer">kunstbloemist.nl</a>
                     <a href="https://eskimoplaza.nl" target="_blank" rel="noopener noreferrer">eskimoplaza.nl</a>
+                    <a href="/privacy.html">Privacy</a>
                 </div>
             </div>
             <div class="footer-meta">
