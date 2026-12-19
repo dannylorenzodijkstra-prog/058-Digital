@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacyverklaring — 058 Digital</title>
-    <meta name="description" content="Privacyverklaring van 058 Digital uit Leeuwarden.">
+    <meta name="description" content="Duidelijke privacyverklaring van 058 Digital: wat wij wel en niet doen met gegevens.">
 
     <link rel="apple-touch-icon" sizes="180x180" href="Logo/058_Digital_Logo.png">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -168,11 +168,28 @@
             border-radius: var(--radius-lg);
             padding: 32px;
             display: grid;
-            gap: 22px;
+            gap: 24px;
         }
 
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .summary-box {
+            background: rgba(7, 27, 62, 0.65);
+            border: 1px solid rgba(255, 210, 0, 0.2);
+            border-radius: var(--radius-md);
+            padding: 18px 20px;
+        }
+
+            .summary-box h2 {
+                margin-bottom: 10px;
+            }
+
         h2 {
-            font-size: 1.2rem;
+            font-size: 1.18rem;
             font-weight: 700;
             color: var(--gold);
             margin-bottom: 8px;
@@ -243,6 +260,10 @@
                 display: none;
             }
 
+            .summary-grid {
+                grid-template-columns: 1fr;
+            }
+
             .card {
                 padding: 24px;
             }
@@ -283,18 +304,38 @@
     <main>
         <div class="container">
             <div class="page-head">
-                <div class="badge">Juridisch & AVG</div>
-                <h1>Privacyverklaring</h1>
-                <p class="updated">Laatst bijgewerkt: december 2026</p>
+                <div class="badge">Privacyverklaring · AVG</div>
+                <h1>Kort en duidelijk: wat wij wel en niet doen</h1>
+                <p class="updated">Laatst bijgewerkt: 20 december 2026</p>
             </div>
 
             <article class="card">
+                <div class="summary-grid">
+                    <div class="summary-box">
+                        <h2>Wat wij NIET doen</h2>
+                        <ul>
+                            <li>Geen eigen analytics- of bezoekersdashboards</li>
+                            <li>Geen advertentie-, marketing- of trackingcookies</li>
+                            <li>Geen profielopbouw of volgen over websites heen</li>
+                            <li>Geen verkoop of verhuur van gegevens</li>
+                        </ul>
+                    </div>
+                    <div class="summary-box">
+                        <h2>Wat er WEL gebeurt</h2>
+                        <ul>
+                            <li>Je stuurt zelf een bericht via het contactformulier</li>
+                            <li>Dat bericht wordt verwerkt via Formspree</li>
+                            <li>De hostingpartij levert de pagina en beveiligt de verbinding</li>
+                        </ul>
+                    </div>
+                </div>
+
                 <section>
-                    <h2>1. Wie wij zijn</h2>
-                    <p>058 Digital is een digitale studio uit Leeuwarden en verwerkt persoonsgegevens in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG).</p>
+                    <h2>1. Wie is verantwoordelijk?</h2>
+                    <p>058 Digital is verantwoordelijk voor de verwerking van persoonsgegevens via deze website, voor zover die plaatsvindt binnen de AVG.</p>
                     <ul>
                         <li><strong>Handelsnaam:</strong> 058 Digital</li>
-                        <li><strong>Land & plaats:</strong> Nederland, Leeuwarden</li>
+                        <li><strong>Vestigingsplaats:</strong> Leeuwarden, Nederland</li>
                         <li><strong>KvK-nummer:</strong> 42231851</li>
                         <li><strong>Btw-identificatienummer:</strong> NL005604432B88</li>
                         <li><strong>E-mail:</strong> <a href="mailto:info058digital@gmail.com">info058digital@gmail.com</a></li>
@@ -302,26 +343,28 @@
                 </section>
 
                 <section>
-                    <h2>2. Welke gegevens verwerken wij?</h2>
+                    <h2>2. Contactformulier (enige actieve invoer)</h2>
+                    <p>058 Digital heeft geen eigen database met bezoekersgegevens. Alleen als jij het contactformulier invult, verwerken wij je <strong>naam</strong>, <strong>e-mailadres</strong> en <strong>bericht</strong>.</p>
                     <ul>
-                        <li><strong>Contactformulier:</strong> naam, e-mailadres en berichtinhoud die je zelf invult.</li>
-                        <li><strong>Technische verbindingsgegevens:</strong> basis server- en verbindingslogs die nodig zijn voor beveiliging en levering van de website.</li>
+                        <li><strong>Doel:</strong> het beantwoorden van je vraag of samenwerkingsverzoek (gerechtvaardigd belang / precontractuele fase, art. 6 lid 1 sub b en f AVG).</li>
+                        <li><strong>Verwerker:</strong> het formulier wordt verzonden via <strong>Formspree</strong> (<a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener noreferrer">privacybeleid van Formspree</a>).</li>
+                        <li><strong>Bewaartermijn:</strong> wij bewaren berichten zolang als nodig is om je verzoek af te handelen en eventuele vervolgvragen te beantwoorden, tenzij een wettelijke bewaarplicht langer geldt.</li>
                     </ul>
                 </section>
 
                 <section>
-                    <h2>3. Doel en bewaartermijn</h2>
-                    <p>Wij gebruiken je gegevens uitsluitend om je vraag, opdracht of samenwerkingsverzoek te behandelen. Berichten worden niet langer bewaard dan nodig voor de afhandeling of voor wettelijke bewaarplichten.</p>
+                    <h2>3. Hosting en technische verbindingsgegevens</h2>
+                    <p>Wij verzamelen zelf geen logs of bezoekersstatistieken. Wel is het technisch onvermijdelijk dat de hosting- en netwerkpartij waar deze site op draait bij een bezoek basisverbindingsgegevens verwerkt (zoals je IP-adres, tijdstip en browserinfo) om de pagina's te kunnen tonen, HTTPS te verzorgen en misbruik/aanvallen af te weren. Hoe lang die infrastructuurlagen die gegevens bewaren, hangt af van de betreffende hostingprovider.</p>
                 </section>
 
                 <section>
-                    <h2>4. Verwerkers en externe links</h2>
-                    <p>Voor het verwerken van het contactformulier wordt gebruikgemaakt van Formspree. Externe links op deze site (zoals 058online.com, zoekmijncadeau.nl, kunstbloemist.nl en eskimoplaza.nl) vallen onder hun eigen privacybeleid.</p>
+                    <h2>4. Externe links en het Formspree-script</h2>
+                    <p>Op deze pagina staat een extern script van Formspree voor het verzenden van het formulier, en staan links naar andere websites (zoals 058online.com, zoekmijncadeau.nl, kunstbloemist.nl en eskimoplaza.nl). Zodra je op een externe link klikt, valt wat daar gebeurt onder het privacybeleid van die partij.</p>
                 </section>
 
                 <section>
-                    <h2>5. Jouw rechten</h2>
-                    <p>Je hebt recht op inzage, rectificatie, verwijdering of beperking van je persoonsgegevens, en je kunt bezwaar maken tegen verwerking. Stuur hiervoor een bericht naar <a href="mailto:info058digital@gmail.com">info058digital@gmail.com</a>.</p>
+                    <h2>5. Jouw rechten en klachten</h2>
+                    <p>Je hebt recht op inzage, rectificatie, verwijdering, beperking van verwerking en bezwaar. Neem hiervoor contact op via <a href="mailto:info058digital@gmail.com">info058digital@gmail.com</a>. Kom je er met ons niet uit, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
                 </section>
             </article>
         </div>
