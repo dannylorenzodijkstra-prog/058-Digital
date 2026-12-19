@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacyverklaring — 058 Digital</title>
+    <meta name="description" content="Privacyverklaring van 058 Digital uit Leeuwarden.">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="Logo/058_Digital_Logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="058 Digital">
+    <meta name="theme-color" content="#071b3e">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='42' fill='%23071b3e'/%3E%3Ctext x='100' y='88' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-weight='900' font-size='64' fill='%23ffd200'%3E058%3C/text%3E%3Cline x1='30' y1='106' x2='170' y2='106' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/%3E%3Ctext x='100' y='158' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-weight='800' font-size='44' fill='%23ffd200'%3EDigital%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-deep: #071b3e;
+            --bg-card: #0c2654;
+            --royal-blue: #0B4F9A;
+            --gold: #ffd200;
+            --gold-hover: #ffe047;
+            --text-main: #ffffff;
+            --text-muted: #c2d1e8;
+            --border-subtle: rgba(255, 255, 255, 0.12);
+            --radius-lg: 20px;
+            --radius-md: 14px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(7, 27, 62, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 76px;
+            gap: 16px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 800;
+            font-size: 1.2rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-icon {
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+            nav a:hover,
+            nav a.active {
+                color: var(--gold);
+            }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 18px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none;
+            background-color: var(--gold);
+            color: #071b3e;
+        }
+
+            .btn:hover {
+                background-color: var(--gold-hover);
+            }
+
+        main {
+            padding: 56px 0 72px;
+            background: radial-gradient(circle at 75% 10%, rgba(11, 79, 154, 0.35), transparent 55%);
+        }
+
+        .page-head {
+            margin-bottom: 28px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255, 210, 0, 0.12);
+            border: 1px solid rgba(255, 210, 0, 0.35);
+            color: var(--gold);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 4vw, 2.7rem);
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            line-height: 1.15;
+            margin-bottom: 8px;
+        }
+
+        .updated {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            display: grid;
+            gap: 22px;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        p, li {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+
+        ul {
+            padding-left: 20px;
+            display: grid;
+            gap: 8px;
+        }
+
+        strong {
+            color: var(--text-main);
+        }
+
+        a {
+            color: var(--gold);
+        }
+
+        footer {
+            border-top: 1px solid var(--border-subtle);
+            padding: 32px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+            .footer-links a {
+                color: var(--text-muted);
+                text-decoration: none;
+            }
+
+                .footer-links a:hover {
+                    color: var(--gold);
+                }
+
+        .footer-meta {
+            font-size: 0.84rem;
+            color: rgba(194, 209, 232, 0.8);
+        }
+
+        @media (max-width: 780px) {
+            nav ul {
+                display: none;
+            }
+
+            .card {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-inner">
+            <a href="/" class="brand" aria-label="058 Digital Home">
+                <svg class="brand-icon" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="058 Digital Logo">
+                    <defs>
+                        <radialGradient id="tileGradPriv" cx="50%" cy="22%" r="78%">
+                            <stop offset="0%" stop-color="#0d3575" />
+                            <stop offset="55%" stop-color="#071b3e" />
+                            <stop offset="100%" stop-color="#020814" />
+                        </radialGradient>
+                    </defs>
+                    <rect x="6" y="6" width="208" height="208" rx="44" fill="url(#tileGradPriv)" stroke="rgba(255,210,0,0.22)" stroke-width="2" />
+                    <text x="110" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="70" fill="#ffd200">058</text>
+                    <line x1="34" y1="114" x2="186" y2="114" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" />
+                    <text x="110" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="48" fill="#ffd200">Digital</text>
+                </svg>
+                <span>058 Digital</span>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="/#diensten">Wat we doen</a></li>
+                    <li><a href="/#projecten">Projecten</a></li>
+                    <li><a href="/privacy.html" class="active">Privacy</a></li>
+                    <li><a href="/#contact" class="btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="page-head">
+                <div class="badge">Juridisch & AVG</div>
+                <h1>Privacyverklaring</h1>
+                <p class="updated">Laatst bijgewerkt: december 2026</p>
+            </div>
+
+            <article class="card">
+                <section>
+                    <h2>1. Wie wij zijn</h2>
+                    <p>058 Digital is een digitale studio uit Leeuwarden en verwerkt persoonsgegevens in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG).</p>
+                    <ul>
+                        <li><strong>Handelsnaam:</strong> 058 Digital</li>
+                        <li><strong>Land & plaats:</strong> Nederland, Leeuwarden</li>
+                        <li><strong>KvK-nummer:</strong> 42231851</li>
+                        <li><strong>Btw-identificatienummer:</strong> NL005604432B88</li>
+                        <li><strong>E-mail:</strong> <a href="mailto:info058digital@gmail.com">info058digital@gmail.com</a></li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>2. Welke gegevens verwerken wij?</h2>
+                    <ul>
+                        <li><strong>Contactformulier:</strong> naam, e-mailadres en berichtinhoud die je zelf invult.</li>
+                        <li><strong>Technische verbindingsgegevens:</strong> basis server- en verbindingslogs die nodig zijn voor beveiliging en levering van de website.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>3. Doel en bewaartermijn</h2>
+                    <p>Wij gebruiken je gegevens uitsluitend om je vraag, opdracht of samenwerkingsverzoek te behandelen. Berichten worden niet langer bewaard dan nodig voor de afhandeling of voor wettelijke bewaarplichten.</p>
+                </section>
+
+                <section>
+                    <h2>4. Verwerkers en externe links</h2>
+                    <p>Voor het verwerken van het contactformulier wordt gebruikgemaakt van Formspree. Externe links op deze site (zoals 058online.com, zoekmijncadeau.nl, kunstbloemist.nl en eskimoplaza.nl) vallen onder hun eigen privacybeleid.</p>
+                </section>
+
+                <section>
+                    <h2>5. Jouw rechten</h2>
+                    <p>Je hebt recht op inzage, rectificatie, verwijdering of beperking van je persoonsgegevens, en je kunt bezwaar maken tegen verwerking. Stuur hiervoor een bericht naar <a href="mailto:info058digital@gmail.com">info058digital@gmail.com</a>.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <div class="footer-top">
+                <div>© 2026 <strong>058 Digital</strong> — Leeuwarden. Alle rechten voorbehouden.</div>
+                <div class="footer-links">
+                    <a href="/">Home</a>
+                    <a href="https://058online.com" target="_blank" rel="noopener noreferrer">058online.com</a>
+                    <a href="https://zoekmijncadeau.nl" target="_blank" rel="noopener noreferrer">zoekmijncadeau.nl</a>
+                    <a href="https://kunstbloemist.nl" target="_blank" rel="noopener noreferrer">kunstbloemist.nl</a>
+                    <a href="https://eskimoplaza.nl" target="_blank" rel="noopener noreferrer">eskimoplaza.nl</a>
+                    <a href="/privacy.html">Privacy</a>
+                </div>
+            </div>
+            <div class="footer-meta">
+                KvK: 42231851 · Btw-id: NL005604432B88 · Leeuwarden
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
